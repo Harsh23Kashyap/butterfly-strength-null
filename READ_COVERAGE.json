@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "title": "Scale-Invariant Strength Assortativity of Streaming Butterflies",
+    "version": "arXiv 2111.12217v1",
+    "url": "https://arxiv.org/abs/2111.12217v1",
+    "pdf_sha256": "526b9a05a21e144a3414dad89cc0b63c1748418727ee51b08da5ed4c001698f0"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "Contents",
+    "1 Introduction",
+    "2 Preliminaries and datasets (with Tables 1 and 2)",
+    "3 Assortativity Analysis in Graph Streams",
+    "3.1 The Proposed Strength Assortativity Quantification Approach",
+    "4 Butterfly Emergence Patterns (opening)",
+    "4.1 Analysis of Real-world Graph Streams",
+    "7 Conclusion"
+  ],
+  "pages_total": 41,
+  "pages_read": 16,
+  "pages_skimmed": 25,
+  "pages_read_list": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 36, 37],
+  "figures_total": 22,
+  "figures_inspected": [
+    "Fig. 2 (page 12, rendered as image)",
+    "Fig. 3 (page 12, rendered as image)",
+    "Fig. 4 (page 13, rendered as image)",
+    "Fig. 5 (page 13, rendered as image)",
+    "Fig. 1 (page 10, caption and text only, not rendered)"
+  ],
+  "code": {
+    "repo": "none released; reimplementation planned from Section 3.1",
+    "commit": "",
+    "license": "",
+    "files_read": []
+  },
+  "excluded": [
+    {"path": "Sections 4.2, 4.3, 4.4 (pages 14 to 21)", "reason": "skimmed: related work and synthetic growth models, not the reproduced result"},
+    {"path": "Sections 5 and 6 (pages 21 to 36)", "reason": "skimmed: sGrow generator and its evaluation, not the reproduced result"},
+    {"path": "References (pages 37 to 41)", "reason": "skimmed"}
+  ],
+  "open_questions": [
+    "F(delta) is defined as the number of edges with strength difference delta. Is each butterfly edge counted once, or once per butterfly it belongs to? The text says each vertex contributes duplicate values because of two adjacent edges, which hints at per-butterfly counting.",
+    "Is vertex strength computed over the whole snapshot G_Nb or only over edges that belong to butterflies?",
+    "Is delta the absolute strength difference |S_i - S_j|?",
+    "How are equal timestamps grouped into bursts for MovieLens 100k, whose timestamps are in seconds? Table 1 gives 49,282 bursts for 100,000 edges.",
+    "The 20 snapshots are 20 equally spaced points over the burst timeline of the analysed prefix (9,600 bursts for ML100k); the exact placement of the first point is not stated.",
+    "Figure 4 shows a WikiLens point near zero, so 'almost all time points' has at least one visible exception; per-point values are only available from the plots."
+  ]
+}

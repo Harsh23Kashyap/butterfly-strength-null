@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["streaming-butterflies-prefs"],
+  "colorSchemes": ["dark"],
+  "steps": [
+    {"name": "select the 14,400-burst snapshot", "actions": [{"click": "[data-nb='14400']"}], "expect": [{"text": ["#ev-nb", "14,400"]}]},
+    {"name": "switch to the per-butterfly unit", "actions": [{"click": "input[value=per_butterfly]"}], "expect": [{"text": ["#ev", "weighted by butterfly count"]}]},
+    {"name": "compare with another snapshot", "actions": [{"select": ["#cmp", "3"]}], "expect": [{"text": ["#cmp-out", "13,440 bursts"]}]},
+    {"name": "open methods", "actions": [{"click": "details summary"}], "expect": [{"visible": "details[open] p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

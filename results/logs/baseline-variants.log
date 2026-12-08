@@ -1,0 +1,12 @@
+960 butterfly_edges 1598 of 1891
+  abs edge r_s=0.1095 pb r_s=0.0748
+  signed edge r_s=0.1095 pb r_s=0.0748
+  abs_degree edge r_s=0.0870 pb r_s=0.0748
+4800 butterfly_edges 9014 of 9222
+  abs edge r_s=0.0456 pb r_s=0.0598
+  signed edge r_s=0.0404 pb r_s=0.0572
+  abs_degree edge r_s=0.0260 pb r_s=0.0923
+9600 butterfly_edges 18493 of 18696
+  abs edge r_s=0.0503 pb r_s=0.0413
+  signed edge r_s=0.0216 pb r_s=0.0180
+  abs_degree edge r_s=0.0432 pb r_s=0.0518

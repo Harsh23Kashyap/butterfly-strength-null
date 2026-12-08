@@ -1,0 +1,36 @@
+{
+ "passed": true,
+ "checks": "161 of 161",
+ "recomputed": {
+  "primary_endpoint": -0.0004130507452574185,
+  "ci90": [
+   -0.001911937244721937,
+   0.0010858357542070998
+  ],
+  "snapshots_within_margin": 10,
+  "verdict": "supported",
+  "primary_endpoint_independent_null": -0.00045441197514663954
+ },
+ "corruption_tests": [
+  {
+   "name": "swap snapshots 1 and 2",
+   "rejected": true
+  },
+  {
+   "name": "raise one r_s by 0.001",
+   "rejected": true
+  },
+  {
+   "name": "replace last cohort member",
+   "rejected": true
+  },
+  {
+   "name": "flip verdict label",
+   "rejected": true
+  },
+  {
+   "name": "add one butterfly to a count",
+   "rejected": true
+  }
+ ]
+}

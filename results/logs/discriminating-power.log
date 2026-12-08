@@ -1,0 +1,2 @@
+edge in_band[0.13,0.22]=3/20 D mean=0.0001 sd=0.0019 max|D|=0.0045 null sd median=0.0018 max=0.0023 z median=nan snapshots |D|<0.02: 20/20
+per_butterfly in_band[0.13,0.22]=6/20 D mean=0.0022 sd=0.0074 max|D|=0.0132 null sd median=0.0024 max=0.0028 z median=2.28 snapshots |D|<0.02: 20/20

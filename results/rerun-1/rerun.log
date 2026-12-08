@@ -1,0 +1,1 @@
+{"cohort": [10560, 11520, 12480, 13440, 14400, 15360, 16320, 17280, 18240, 19200], "null_perms": 200, "margin": 0.02, "mean_D_edge": -0.0004130507452573963, "ci90_D_edge": [-0.0019119372447219051, 0.0010858357542071126], "snapshots_within_margin": 10, "verdict": "supported: r_s matches the strength-shuffle null"}

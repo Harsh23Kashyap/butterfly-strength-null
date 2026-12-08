@@ -1,0 +1,851 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/extension/extension.json": "134abff17ed30620a63f70b90160436c6d552640cf581ef562481dffd87ab99e",
+  "results/extension/progress.jsonl": "fc2474c80dfec87c88d99660e3aea7e9d77ef129d2206dc34a83b96fb9118cfc",
+  "u.data (shared cache)": "06416e597f82b7342361e41163890c81036900f418ad91315590814211dca490"
+ },
+ "passed": true,
+ "checks_passed": "161 of 161",
+ "checks": [
+  {
+   "name": "u.data sha256 matches PROTOCOL.md",
+   "ok": true,
+   "detail": "06416e597f82b7342361e41163890c81036900f418ad91315590814211dca490"
+  },
+  {
+   "name": "sealed files unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort order and membership",
+   "ok": true,
+   "detail": "[10560, 11520, 12480, 13440, 14400, 15360, 16320, 17280, 18240, 19200]"
+  },
+  {
+   "name": "cohort disjoint from development slice",
+   "ok": true,
+   "detail": "min 10560"
+  },
+  {
+   "name": "null permutations per snapshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "10560 edge count",
+   "ok": true,
+   "detail": "20839 vs 20839"
+  },
+  {
+   "name": "10560 butterfly count",
+   "ok": true,
+   "detail": "7890427 vs 7890427"
+  },
+  {
+   "name": "10560 identity sum per-edge = 4 x butterflies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "10560 butterfly edges",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "10560 edge F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "10560 edge r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "10560 edge embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "10560 per_butterfly F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "10560 per_butterfly r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "10560 per_butterfly embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "10560 pearson recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "10560 D_edge identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "10560 D_per_butterfly identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "10560 independent null mean edge within 0.002",
+   "ok": true,
+   "detail": "0.05143 vs 0.05145"
+  },
+  {
+   "name": "10560 independent null mean per-butterfly within 0.002",
+   "ok": true,
+   "detail": "0.03677 vs 0.03686"
+  },
+  {
+   "name": "11520 edge count",
+   "ok": true,
+   "detail": "22773 vs 22773"
+  },
+  {
+   "name": "11520 butterfly count",
+   "ok": true,
+   "detail": "9438541 vs 9438541"
+  },
+  {
+   "name": "11520 identity sum per-edge = 4 x butterflies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "11520 butterfly edges",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "11520 edge F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "11520 edge r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "11520 edge embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "11520 per_butterfly F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "11520 per_butterfly r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "11520 per_butterfly embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "11520 pearson recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "11520 D_edge identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "11520 D_per_butterfly identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "11520 independent null mean edge within 0.002",
+   "ok": true,
+   "detail": "0.05341 vs 0.05326"
+  },
+  {
+   "name": "11520 independent null mean per-butterfly within 0.002",
+   "ok": true,
+   "detail": "0.03561 vs 0.03588"
+  },
+  {
+   "name": "12480 edge count",
+   "ok": true,
+   "detail": "24806 vs 24806"
+  },
+  {
+   "name": "12480 butterfly count",
+   "ok": true,
+   "detail": "10909498 vs 10909498"
+  },
+  {
+   "name": "12480 identity sum per-edge = 4 x butterflies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "12480 butterfly edges",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "12480 edge F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "12480 edge r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "12480 edge embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "12480 per_butterfly F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "12480 per_butterfly r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "12480 per_butterfly embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "12480 pearson recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "12480 D_edge identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "12480 D_per_butterfly identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "12480 independent null mean edge within 0.002",
+   "ok": true,
+   "detail": "0.06173 vs 0.06191"
+  },
+  {
+   "name": "12480 independent null mean per-butterfly within 0.002",
+   "ok": true,
+   "detail": "0.04413 vs 0.04403"
+  },
+  {
+   "name": "13440 edge count",
+   "ok": true,
+   "detail": "26870 vs 26870"
+  },
+  {
+   "name": "13440 butterfly count",
+   "ok": true,
+   "detail": "12954379 vs 12954379"
+  },
+  {
+   "name": "13440 identity sum per-edge = 4 x butterflies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "13440 butterfly edges",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "13440 edge F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "13440 edge r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "13440 edge embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "13440 per_butterfly F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "13440 per_butterfly r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "13440 per_butterfly embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "13440 pearson recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "13440 D_edge identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "13440 D_per_butterfly identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "13440 independent null mean edge within 0.002",
+   "ok": true,
+   "detail": "0.07335 vs 0.07334"
+  },
+  {
+   "name": "13440 independent null mean per-butterfly within 0.002",
+   "ok": true,
+   "detail": "0.05714 vs 0.05689"
+  },
+  {
+   "name": "14400 edge count",
+   "ok": true,
+   "detail": "28926 vs 28926"
+  },
+  {
+   "name": "14400 butterfly count",
+   "ok": true,
+   "detail": "15307376 vs 15307376"
+  },
+  {
+   "name": "14400 identity sum per-edge = 4 x butterflies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "14400 butterfly edges",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "14400 edge F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "14400 edge r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "14400 edge embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "14400 per_butterfly F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "14400 per_butterfly r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "14400 per_butterfly embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "14400 pearson recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "14400 D_edge identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "14400 D_per_butterfly identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "14400 independent null mean edge within 0.002",
+   "ok": true,
+   "detail": "0.07916 vs 0.07938"
+  },
+  {
+   "name": "14400 independent null mean per-butterfly within 0.002",
+   "ok": true,
+   "detail": "0.06347 vs 0.06328"
+  },
+  {
+   "name": "15360 edge count",
+   "ok": true,
+   "detail": "30925 vs 30925"
+  },
+  {
+   "name": "15360 butterfly count",
+   "ok": true,
+   "detail": "17669086 vs 17669086"
+  },
+  {
+   "name": "15360 identity sum per-edge = 4 x butterflies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "15360 butterfly edges",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "15360 edge F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "15360 edge r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "15360 edge embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "15360 per_butterfly F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "15360 per_butterfly r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "15360 per_butterfly embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "15360 pearson recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "15360 D_edge identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "15360 D_per_butterfly identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "15360 independent null mean edge within 0.002",
+   "ok": true,
+   "detail": "0.07796 vs 0.07789"
+  },
+  {
+   "name": "15360 independent null mean per-butterfly within 0.002",
+   "ok": true,
+   "detail": "0.05351 vs 0.05361"
+  },
+  {
+   "name": "16320 edge count",
+   "ok": true,
+   "detail": "33000 vs 33000"
+  },
+  {
+   "name": "16320 butterfly count",
+   "ok": true,
+   "detail": "19891842 vs 19891842"
+  },
+  {
+   "name": "16320 identity sum per-edge = 4 x butterflies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "16320 butterfly edges",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "16320 edge F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "16320 edge r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "16320 edge embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "16320 per_butterfly F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "16320 per_butterfly r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "16320 per_butterfly embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "16320 pearson recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "16320 D_edge identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "16320 D_per_butterfly identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "16320 independent null mean edge within 0.002",
+   "ok": true,
+   "detail": "0.07727 vs 0.07744"
+  },
+  {
+   "name": "16320 independent null mean per-butterfly within 0.002",
+   "ok": true,
+   "detail": "0.05583 vs 0.05612"
+  },
+  {
+   "name": "17280 edge count",
+   "ok": true,
+   "detail": "35076 vs 35076"
+  },
+  {
+   "name": "17280 butterfly count",
+   "ok": true,
+   "detail": "23095086 vs 23095086"
+  },
+  {
+   "name": "17280 identity sum per-edge = 4 x butterflies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "17280 butterfly edges",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "17280 edge F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "17280 edge r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "17280 edge embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "17280 per_butterfly F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "17280 per_butterfly r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "17280 per_butterfly embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "17280 pearson recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "17280 D_edge identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "17280 D_per_butterfly identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "17280 independent null mean edge within 0.002",
+   "ok": true,
+   "detail": "0.07586 vs 0.07559"
+  },
+  {
+   "name": "17280 independent null mean per-butterfly within 0.002",
+   "ok": true,
+   "detail": "0.05207 vs 0.05196"
+  },
+  {
+   "name": "18240 edge count",
+   "ok": true,
+   "detail": "36827 vs 36827"
+  },
+  {
+   "name": "18240 butterfly count",
+   "ok": true,
+   "detail": "26096848 vs 26096848"
+  },
+  {
+   "name": "18240 identity sum per-edge = 4 x butterflies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "18240 butterfly edges",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "18240 edge F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "18240 edge r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "18240 edge embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "18240 per_butterfly F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "18240 per_butterfly r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "18240 per_butterfly embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "18240 pearson recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "18240 D_edge identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "18240 D_per_butterfly identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "18240 independent null mean edge within 0.002",
+   "ok": true,
+   "detail": "0.07369 vs 0.07397"
+  },
+  {
+   "name": "18240 independent null mean per-butterfly within 0.002",
+   "ok": true,
+   "detail": "0.04979 vs 0.04966"
+  },
+  {
+   "name": "19200 edge count",
+   "ok": true,
+   "detail": "38590 vs 38590"
+  },
+  {
+   "name": "19200 butterfly count",
+   "ok": true,
+   "detail": "28691929 vs 28691929"
+  },
+  {
+   "name": "19200 identity sum per-edge = 4 x butterflies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "19200 butterfly edges",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "19200 edge F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "19200 edge r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "19200 edge embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "19200 per_butterfly F sums to 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "19200 per_butterfly r_s = F1 - 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "19200 per_butterfly embedding recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "19200 pearson recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "19200 D_edge identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "19200 D_per_butterfly identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "19200 independent null mean edge within 0.002",
+   "ok": true,
+   "detail": "0.07679 vs 0.07684"
+  },
+  {
+   "name": "19200 independent null mean per-butterfly within 0.002",
+   "ok": true,
+   "detail": "0.05494 vs 0.05506"
+  },
+  {
+   "name": "primary mean D recomputed",
+   "ok": true,
+   "detail": "-0.0004130507452574185"
+  },
+  {
+   "name": "primary 90% interval recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "snapshots within margin recomputed",
+   "ok": true,
+   "detail": "10 of 10"
+  },
+  {
+   "name": "verdict label recomputed",
+   "ok": true,
+   "detail": "supported"
+  },
+  {
+   "name": "verdict with independent null seeds",
+   "ok": true,
+   "detail": "supported"
+  },
+  {
+   "name": "progress.jsonl matches",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "swap snapshots 1 and 2",
+   "rejected": true
+  },
+  {
+   "name": "raise one r_s by 0.001",
+   "rejected": true
+  },
+  {
+   "name": "replace last cohort member",
+   "rejected": true
+  },
+  {
+   "name": "flip verdict label",
+   "rejected": true
+  },
+  {
+   "name": "add one butterfly to a count",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": -0.0004130507452574185,
+  "ci90": [
+   -0.001911937244721937,
+   0.0010858357542070998
+  ],
+  "snapshots_within_margin": 10,
+  "verdict": "supported",
+  "primary_endpoint_independent_null": -0.00045441197514663954
+ },
+ "notes": "independent null uses seed N_b + 7000003, compared within 0.002 (PROTOCOL.md rerun tolerance)"
+}

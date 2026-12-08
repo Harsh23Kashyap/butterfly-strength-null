@@ -1,0 +1,26 @@
+./src/sba.py:31: RuntimeWarning: divide by zero encountered in matmul
+  aata = (a @ a.T) @ a
+./src/sba.py:31: RuntimeWarning: overflow encountered in matmul
+  aata = (a @ a.T) @ a
+./src/sba.py:31: RuntimeWarning: invalid value encountered in matmul
+  aata = (a @ a.T) @ a
+{"N_b": 480, "edges": 910, "butterflies": 9739, "r_s_edge": 0.1862, "r_s_pb": 0.1007, "null_edge": 0.1862, "null_pb": 0.1007}
+{"N_b": 960, "edges": 1891, "butterflies": 67561, "r_s_edge": 0.1095, "r_s_pb": 0.0748, "null_edge": 0.1095, "null_pb": 0.0748}
+{"N_b": 1440, "edges": 2999, "butterflies": 133647, "r_s_edge": 0.1938, "r_s_pb": 0.1746, "null_edge": 0.1941, "null_pb": 0.1785}
+{"N_b": 1920, "edges": 3921, "butterflies": 260212, "r_s_edge": 0.1671, "r_s_pb": 0.153, "null_edge": 0.1639, "null_pb": 0.1514}
+{"N_b": 2400, "edges": 4894, "butterflies": 398012, "r_s_edge": 0.1126, "r_s_pb": 0.1584, "null_edge": 0.11, "null_pb": 0.1621}
+{"N_b": 2880, "edges": 5778, "butterflies": 549875, "r_s_edge": 0.0715, "r_s_pb": 0.1612, "null_edge": 0.0713, "null_pb": 0.1696}
+{"N_b": 3360, "edges": 6562, "butterflies": 712195, "r_s_edge": 0.0751, "r_s_pb": 0.1318, "null_edge": 0.0754, "null_pb": 0.1413}
+{"N_b": 3840, "edges": 7425, "butterflies": 920902, "r_s_edge": 0.0691, "r_s_pb": 0.1384, "null_edge": 0.0681, "null_pb": 0.1481}
+{"N_b": 4320, "edges": 8243, "butterflies": 1164834, "r_s_edge": 0.0549, "r_s_pb": 0.0783, "null_edge": 0.0541, "null_pb": 0.0775}
+{"N_b": 4800, "edges": 9222, "butterflies": 1516365, "r_s_edge": 0.0456, "r_s_pb": 0.0598, "null_edge": 0.0437, "null_pb": 0.0594}
+{"N_b": 5280, "edges": 9993, "butterflies": 1775931, "r_s_edge": 0.0605, "r_s_pb": 0.0704, "null_edge": 0.0603, "null_pb": 0.0714}
+{"N_b": 5760, "edges": 10922, "butterflies": 2183129, "r_s_edge": 0.0615, "r_s_pb": 0.0652, "null_edge": 0.0622, "null_pb": 0.0651}
+{"N_b": 6240, "edges": 11922, "butterflies": 2606461, "r_s_edge": 0.0567, "r_s_pb": 0.0526, "null_edge": 0.0577, "null_pb": 0.0474}
+{"N_b": 6720, "edges": 12961, "butterflies": 2989729, "r_s_edge": 0.0455, "r_s_pb": 0.0458, "null_edge": 0.0501, "null_pb": 0.0405}
+{"N_b": 7200, "edges": 13852, "butterflies": 3373063, "r_s_edge": 0.0454, "r_s_pb": 0.0488, "null_edge": 0.0489, "null_pb": 0.0421}
+{"N_b": 7680, "edges": 14749, "butterflies": 3803766, "r_s_edge": 0.0463, "r_s_pb": 0.0387, "null_edge": 0.0484, "null_pb": 0.0265}
+{"N_b": 8160, "edges": 15678, "butterflies": 4242513, "r_s_edge": 0.0552, "r_s_pb": 0.0475, "null_edge": 0.0536, "null_pb": 0.036}
+{"N_b": 8640, "edges": 16706, "butterflies": 4777568, "r_s_edge": 0.052, "r_s_pb": 0.0485, "null_edge": 0.0518, "null_pb": 0.0353}
+{"N_b": 9120, "edges": 17655, "butterflies": 5722062, "r_s_edge": 0.0433, "r_s_pb": 0.0377, "null_edge": 0.042, "null_pb": 0.0273}
+{"N_b": 9600, "edges": 18696, "butterflies": 6492834, "r_s_edge": 0.0503, "r_s_pb": 0.0413, "null_edge": 0.0496, "null_pb": 0.0281}

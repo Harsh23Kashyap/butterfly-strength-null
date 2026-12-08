@@ -1,0 +1,91 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked environment (environment/.venv from environment/uv.lock, Python 3.12.13), no rebuild; python -B, PYTHONDONTWRITEBYTECODE=1, PYTHONNOUSERSITE=1, env -i with only HOME and PATH; new output directory",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env -i HOME=$HOME PATH=/usr/bin:/bin PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 ./environment/.venv/bin/python -B -c \"import sys; sys.path.insert(0, './scripts'); import run_extension; run_extension.main('./results/rerun-1/extension')\""
+ ],
+ "methods_rerun": [
+  "r_s edge unit",
+  "r_s per-butterfly unit",
+  "strength-shuffle null (control), 200 permutations, seed N_b",
+  "Pearson mechanism check"
+ ],
+ "outputs": {
+  "results/rerun-1/extension/extension.json": "134abff17ed30620a63f70b90160436c6d552640cf581ef562481dffd87ab99e",
+  "results/rerun-1/extension/progress.jsonl": "6b78e1abb3d59418c192ad6d3dc297b4762d6152416bf3c1d7631ee6b4efe522"
+ },
+ "first_run": {
+  "results/extension/extension.json": "134abff17ed30620a63f70b90160436c6d552640cf581ef562481dffd87ab99e"
+ },
+ "compared": [
+  "progress.10560.D_edge",
+  "progress.10560.N_b",
+  "progress.11520.D_edge",
+  "progress.11520.N_b",
+  "progress.12480.D_edge",
+  "progress.12480.N_b",
+  "progress.13440.D_edge",
+  "progress.13440.N_b",
+  "progress.14400.D_edge",
+  "progress.14400.N_b",
+  "progress.15360.D_edge",
+  "progress.15360.N_b",
+  "progress.16320.D_edge",
+  "progress.16320.N_b",
+  "progress.17280.D_edge",
+  "progress.17280.N_b",
+  "progress.18240.D_edge",
+  "progress.18240.N_b",
+  "progress.19200.D_edge",
+  "progress.19200.N_b",
+  "snapshots[*].D_edge",
+  "snapshots[*].D_per_butterfly",
+  "snapshots[*].N_b",
+  "snapshots[*].butterflies",
+  "snapshots[*].butterfly_edges",
+  "snapshots[*].edge.F1",
+  "snapshots[*].edge.F2",
+  "snapshots[*].edge.F3",
+  "snapshots[*].edge.F4",
+  "snapshots[*].edge.mu",
+  "snapshots[*].edge.r_s",
+  "snapshots[*].edge.sigma",
+  "snapshots[*].edges",
+  "snapshots[*].null.edge.mean",
+  "snapshots[*].null.edge.n",
+  "snapshots[*].null.edge.sd",
+  "snapshots[*].null.per_butterfly.mean",
+  "snapshots[*].null.per_butterfly.n",
+  "snapshots[*].null.per_butterfly.sd",
+  "snapshots[*].pearson_strength",
+  "snapshots[*].per_butterfly.F1",
+  "snapshots[*].per_butterfly.F2",
+  "snapshots[*].per_butterfly.F3",
+  "snapshots[*].per_butterfly.F4",
+  "snapshots[*].per_butterfly.mu",
+  "snapshots[*].per_butterfly.r_s",
+  "snapshots[*].per_butterfly.sigma",
+  "summary.ci90_D_edge",
+  "summary.cohort",
+  "summary.margin",
+  "summary.mean_D_edge",
+  "summary.null_perms",
+  "summary.snapshots_within_margin",
+  "summary.verdict"
+ ],
+ "fields_compared": 307,
+ "excluded_fields": [
+  "progress.jsonl seconds (timings)"
+ ],
+ "tolerances": {
+  "butterfly counts, observed r_s": "exact",
+  "null means (same seeds)": "exact",
+  "all other fields": "exact"
+ },
+ "extension_json_bytes_identical": true,
+ "matched": true,
+ "differences": [],
+ "not_rerun": [
+  "scripts/baseline.py: writes to the fixed path results/baseline.json and refuses to overwrite it, so a rerun needs a code change; not part of the sealed protocol"
+ ]
+}

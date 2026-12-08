@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Strength pairing in streaming butterflies: a MovieLens re-measurement</title>
+  <meta name="description" content="A reimplementation of the strength assortativity factor r_s from Scale-Invariant Strength Assortativity of Streaming Butterflies, checked against a shuffled pairing on MovieLens 100k.">
+  <script type="module" crossorigin src="/butterfly-strength-null/assets/main-C4DdBDKu.js"></script>
+  <link rel="stylesheet" crossorigin href="/butterfly-strength-null/assets/main-Vxe2TVzn.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="wordmark"><svg class="fly" viewBox="0 0 24 20" aria-hidden="true"><use href="#fly"/></svg>Streaming butterflies, re-measured</p>
+  </header>
+  <svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+    <symbol id="fly" viewBox="0 0 24 20">
+      <path d="M5 4 L5 16 M5 4 L19 16 M19 4 L5 16 M19 4 L19 16" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <circle cx="5" cy="4" r="3" fill="currentColor"/><circle cx="19" cy="4" r="3" fill="currentColor"/>
+      <rect x="2" y="13" width="6" height="6" fill="currentColor"/><rect x="16" y="13" width="6" height="6" fill="currentColor"/>
+    </symbol>
+  </svg>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. The page reads one file, data.json, next to this page; it may be missing or the connection dropped.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+
+      <section class="hero" aria-labelledby="q">
+        <div class="hero-text">
+          <h1 id="q">When two viewers rate the same two films, are their rating totals alike?</h1>
+          <p class="lede">A butterfly in a rating stream is two viewers who both rated the same two films. Sheshbolouki and Özsu measure, with a factor called r_s, whether the viewer and the film at each end of a butterfly edge carry similar strength (rating totals). Across seven streams they report r_s between 0.15 and 0.2 at almost all time points.</p>
+          <p class="finding">Our study, MovieLens 100k only: under our reading of the definition, r_s sits within 0.02 of a shuffled pairing at 10 of 10 held-out snapshots. Mean difference -0.0004, 90 percent interval -0.0019 to 0.0011.</p>
+          <p class="control">Control: the shuffle keeps the same butterfly edges and both lists of strengths, and only re-pairs films with viewers, 200 times per snapshot.</p>
+          <p><a class="action" href="#bench">Open the snapshot bench</a></p>
+        </div>
+        <figure class="stub" aria-labelledby="stub-cap">
+          <figcaption id="stub-cap">Saved snapshot, edge unit</figcaption>
+          <dl id="hero-stub" class="pair-list"></dl>
+        </figure>
+      </section>
+
+      <div class="halves">
+        <section class="half" aria-labelledby="paper-h">
+          <h2 id="paper-h"><svg class="fly" viewBox="0 0 24 20" aria-hidden="true"><use href="#fly"/></svg>The paper: seven rating and review streams</h2>
+          <p>The paper treats each stream as a growing two-sided graph of users and items, read in bursts of edges that share a timestamp. It counts butterflies as the graph grows and measures how strength is arranged across them.</p>
+          <p>Method in plain terms: for every edge that sits in at least one butterfly, take the gap between the user's strength and the item's strength. Find the share of edges whose gap is at most the mean gap, and subtract one half. A positive r_s means most butterfly edges join ends of similar strength.</p>
+          <p>Reported result: r_s between 0.15 and 0.2 in all streams at almost all snapshots, which the authors read as scale-invariant strength assortativity. The authors released no code.</p>
+        </section>
+        <section class="half" aria-labelledby="ours-h">
+          <h2 id="ours-h"><svg class="fly" viewBox="0 0 24 20" aria-hidden="true"><use href="#fly"/></svg>Our work: MovieLens 100k in Python</h2>
+          <p>We reimplemented r_s from the paper's text in Python (numpy, scipy) and ran it on 1 of the 7 streams.</p>
+          <h3>Reproduction, first 9,600 bursts of MovieLens 100k</h3>
+          <p>Data handling matched the paper exactly: 49,282 bursts, and at snapshot 20 (9,600 bursts) 18,696 edges and 6,492,834 butterflies.</p>
+          <p>The r_s band did not match. At snapshot 20 our r_s is 0.0503, and 3 of 20 snapshots fall in [0.13, 0.22] (6 of 20 when each edge is weighted by its butterfly count). We read this as a difference in setup: the text leaves open how edges are counted and how strength is scoped. We did not tune the definition toward the band.</p>
+          <h3>Extension, 10 held-out snapshots of MovieLens 100k (20,839 to 38,590 edges)</h3>
+          <p>Observed r_s ran from 0.054 to 0.081; the shuffled null mean ran from 0.0514 to 0.0792. The two sat within 0.02 at 10 of 10 snapshots, which the rule fixed before the run calls supported.</p>
+          <p>Weighting each edge by its butterfly count, the difference was 0.0126 to 0.0200, within 0.02 at 9 of 10. Paired strengths are mildly opposed (Pearson -0.172 to -0.164, so |rho| &lt; 0.1 at 0 of 10), and r_s does not register that pairing: the protocol labels this a mechanism mismatch.</p>
+          <p>In our setup, 0 of 10 held-out snapshots reached [0.15, 0.2] in either unit.</p>
+        </section>
+      </div>
+
+      <section class="chart-block" aria-labelledby="chart-h">
+        <h2 id="chart-h"><svg class="fly" viewBox="0 0 24 20" aria-hidden="true"><use href="#fly"/></svg>Observed r_s beside the shuffled null, 10 held-out MovieLens 100k snapshots</h2>
+        <p class="note">Each butterfly mark is our observed r_s. The grey tick is the null mean over 200 shuffles, with a band two null standard deviations either side. The selected unit applies.</p>
+        <div class="scroll-region" role="region" aria-label="Observed and null r_s chart" tabindex="0">
+          <svg id="chart" role="img" aria-labelledby="chart-title chart-desc" viewBox="0 0 720 300"><title id="chart-title">Observed and null r_s by snapshot</title><desc id="chart-desc">Drawn from data.json</desc></svg>
+        </div>
+      </section>
+
+      <section id="bench" class="bench" aria-labelledby="bench-h">
+        <h2 id="bench-h"><svg class="fly" viewBox="0 0 24 20" aria-hidden="true"><use href="#fly"/></svg>Snapshot bench: the 10 held-out MovieLens 100k snapshots</h2>
+        <p class="note">Pick a snapshot, read its evidence, compare it with another, and export a stub that the bundled checker can verify against the saved data.</p>
+        <div class="bench-grid">
+          <div class="bench-list">
+            <h3 id="list-h">Snapshots by bursts read</h3>
+            <ul id="snap-list" aria-labelledby="list-h"></ul>
+          </div>
+          <div class="bench-main">
+            <fieldset class="unit">
+              <legend>Counting unit</legend>
+              <label><input type="radio" name="unit" value="edge" checked> Each butterfly edge once</label>
+              <label><input type="radio" name="unit" value="per_butterfly"> Weighted by butterfly count</label>
+            </fieldset>
+            <article class="stub evidence" aria-labelledby="ev-h">
+              <h3 id="ev-h">Evidence stub for <span id="ev-nb"></span> bursts</h3>
+              <dl id="ev" class="pair-list"></dl>
+              <p id="ev-verdict" class="verdict"></p>
+            </article>
+            <div class="compare">
+              <label for="cmp">Compare with</label>
+              <select id="cmp"></select>
+              <p id="cmp-out" aria-live="polite"></p>
+            </div>
+            <div class="controls">
+              <button id="play" type="button">Step through snapshots</button>
+              <button id="pause" type="button">Pause</button>
+              <span id="playstate" aria-live="polite">paused</span>
+              <button id="export" type="button" class="primary">Export evidence stub</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="more" aria-labelledby="more-h">
+        <h2 id="more-h">Methods, limits and sources</h2>
+        <details>
+          <summary>Methods: how our r_s and the null were computed</summary>
+          <p>Bursts are groups of MovieLens 100k ratings that share a timestamp, read in time order. Snapshots are cumulative. Butterflies per edge come from a sparse integer matrix product; strengths are rating sums over the whole snapshot. The null permutes item-end strengths across the same butterfly edges, 200 permutations per snapshot, with the snapshot size as seed. The protocol was sealed before the extension ran.</p>
+        </details>
+        <details>
+          <summary>Limits of this study</summary>
+          <p>1 of 7 streams, 1 null model, 200 permutations per snapshot. The 10 snapshots are nested, so the interval is descriptive. Because our r_s band differs from the paper's, the null comparison is made against our r_s; with the authors' counting choice, r_s could separate from the null where ours does not. The degree-preserving null and the other six streams are unrun.</p>
+        </details>
+        <details>
+          <summary>Evidence: validation and clean rerun</summary>
+          <p>An independent validator that imports none of the producing code passed 161 of 161 checks and rejected 5 of 5 planted corruptions; with its own null seeds the mean difference was -0.00045. A clean rerun matched 307 of 307 compared fields, with a byte-identical output file.</p>
+        </details>
+        <details>
+          <summary>Sources and licenses</summary>
+          <p>Paper: Aida Sheshbolouki and M. Tamer Özsu, <a href="https://arxiv.org/abs/2111.12217v1">Scale-Invariant Strength Assortativity of Streaming Butterflies</a>, arXiv. Data: <a href="https://grouplens.org/datasets/movielens/100k/">MovieLens 100k</a>, GroupLens Research, used under its research terms and not redistributed here; this page shows only counts and factors, no ratings or user text. Design review guided by Unslop by Damir Sokolovsky, CC BY 4.0.</p>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Scale-Invariant Strength Assortativity of Streaming Butterflies; not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/butterfly-strength-null">Source and supplied research evidence</a></p></body>
+</html>
