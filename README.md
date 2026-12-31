@@ -1,5 +1,7 @@
 # Strength assortativity of streaming butterflies: a null check
 
+[Open the interactive study](https://harsh23kashyap.github.io/butterfly-strength-null/)
+
 An independent study of "Scale-Invariant Strength Assortativity of Streaming Butterflies" (Aida Sheshbolouki and M. Tamer Özsu, arXiv 2111.12217v1); not affiliated with or endorsed by its authors. Built by Harsh Kashyap.
 
 ## Question
